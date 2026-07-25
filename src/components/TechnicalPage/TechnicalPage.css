@@ -1,0 +1,60 @@
+.technical-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: sans-serif;
+}
+
+.page-subtitle {
+  color: #666;
+  margin-top: -0.5rem;
+  margin-bottom: 2rem;
+}
+
+.tech-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.tech-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.tech-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.tech-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #444;
+  font-weight: 500;
+}
+
+.value {
+  color: #888;
+}
+
+.status {
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.status.pending {
+  background: #fff4e5;
+  color: #b26a00;
+}
